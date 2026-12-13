@@ -1,0 +1,151 @@
+{
+  "width": 64,
+  "height": 48,
+  "display_name": "EL DEL DIARIO",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 384,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 768,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 1152,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 1536,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 1920,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 2304,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 2688,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 3072,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 3456,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "rosary_windup_D",
+      "offset": 3840,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "rosary_windup_I",
+      "offset": 4224,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "rosary_swing_D",
+      "offset": 4608,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "rosary_swing_I",
+      "offset": 4992,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 5376,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 5760,
+      "size": 384,
+      "anchor": [
+        32,
+        45
+      ]
+    }
+  ]
+}

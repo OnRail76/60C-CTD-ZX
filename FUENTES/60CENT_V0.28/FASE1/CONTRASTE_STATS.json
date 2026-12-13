@@ -1,0 +1,31 @@
+{
+  "QUINQUI": {
+    "ink_before": 2167,
+    "ink_after": 2798,
+    "opaque_before": 2470,
+    "opaque_after": 4267
+  },
+  "PATINETERO": {
+    "ink_before": 3373,
+    "ink_after": 3460,
+    "opaque_before": 3750,
+    "opaque_after": 5324
+  },
+  "GORRAS": {
+    "ink_before": 3951,
+    "ink_after": 3996,
+    "opaque_before": 4416,
+    "opaque_after": 5798
+  },
+  "EL CU\u00d1AO": {
+    "ink_before": 7124,
+    "ink_after": 7184,
+    "opaque_before": 7953,
+    "opaque_after": 9817
+  },
+  "background": {
+    "y72_127_ink_before": 15128,
+    "y72_127_ink_after": 8368,
+    "tiles": 375
+  }
+}

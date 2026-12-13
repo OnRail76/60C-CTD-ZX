@@ -1,0 +1,7 @@
+PASS type 1 12 actual engine movements with 1-2-3-4 cycle
+PASS type 2 12 actual engine movements with 1-2-3-4 cycle
+PASS type 3 12 actual engine movements with 1-2-3-4 cycle
+PASS type 4 12 actual engine movements with 1-2-3-4 cycle
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+PASS 3 hits, guard vs repeated hits, counterattack damage, dodge, vulnerability restored, ANTISYSTEM bypass, exact health bar
+PASS station rooms, three enemy types together, unique walk frames, final boss HUD

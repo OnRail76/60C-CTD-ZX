@@ -1,0 +1,1 @@
+PASS scooter: 60 hitbox cases, 5 active attack updates, one-hit kill, no extra score, short stationary death, jump dodge, hidden return, original two poses

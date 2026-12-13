@@ -1,0 +1,3 @@
+PASS original SCR unchanged outside footer; 128 IRQs, 2 cycles yellow/off/cyan/off
+PASS distinct AY start jingle, 32 IRQ delay, held fire requires release, game theme starts
+PASS Kempston fire

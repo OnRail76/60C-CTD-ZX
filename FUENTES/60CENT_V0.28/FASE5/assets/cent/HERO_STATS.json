@@ -1,0 +1,444 @@
+[
+  {
+    "name": "idle_1",
+    "before": [
+      12,
+      9,
+      36,
+      46
+    ],
+    "after": [
+      9,
+      4,
+      39,
+      46
+    ],
+    "ink_before": 242,
+    "ink_after": 351
+  },
+  {
+    "name": "idle_2",
+    "before": [
+      12,
+      9,
+      36,
+      46
+    ],
+    "after": [
+      9,
+      4,
+      39,
+      46
+    ],
+    "ink_before": 294,
+    "ink_after": 429
+  },
+  {
+    "name": "walk_1",
+    "before": [
+      12,
+      9,
+      37,
+      46
+    ],
+    "after": [
+      9,
+      4,
+      40,
+      46
+    ],
+    "ink_before": 183,
+    "ink_after": 267
+  },
+  {
+    "name": "walk_2",
+    "before": [
+      17,
+      9,
+      36,
+      46
+    ],
+    "after": [
+      15,
+      4,
+      39,
+      46
+    ],
+    "ink_before": 155,
+    "ink_after": 233
+  },
+  {
+    "name": "walk_3",
+    "before": [
+      12,
+      9,
+      37,
+      46
+    ],
+    "after": [
+      9,
+      4,
+      40,
+      46
+    ],
+    "ink_before": 179,
+    "ink_after": 263
+  },
+  {
+    "name": "walk_4",
+    "before": [
+      17,
+      9,
+      36,
+      46
+    ],
+    "after": [
+      15,
+      4,
+      39,
+      46
+    ],
+    "ink_before": 170,
+    "ink_after": 253
+  },
+  {
+    "name": "guard_1",
+    "before": [
+      11,
+      12,
+      36,
+      46
+    ],
+    "after": [
+      8,
+      8,
+      39,
+      46
+    ],
+    "ink_before": 227,
+    "ink_after": 337
+  },
+  {
+    "name": "guard_2",
+    "before": [
+      10,
+      12,
+      37,
+      46
+    ],
+    "after": [
+      7,
+      8,
+      40,
+      46
+    ],
+    "ink_before": 257,
+    "ink_after": 373
+  },
+  {
+    "name": "punch_1",
+    "before": [
+      5,
+      12,
+      42,
+      46
+    ],
+    "after": [
+      4,
+      8,
+      44,
+      46
+    ],
+    "ink_before": 296,
+    "ink_after": 370
+  },
+  {
+    "name": "punch_2",
+    "before": [
+      4,
+      12,
+      43,
+      46
+    ],
+    "after": [
+      3,
+      8,
+      44,
+      46
+    ],
+    "ink_before": 238,
+    "ink_after": 302
+  },
+  {
+    "name": "guard_3",
+    "before": [
+      10,
+      12,
+      37,
+      46
+    ],
+    "after": [
+      7,
+      8,
+      40,
+      46
+    ],
+    "ink_before": 240,
+    "ink_after": 348
+  },
+  {
+    "name": "kick_ready",
+    "before": [
+      11,
+      12,
+      36,
+      46
+    ],
+    "after": [
+      8,
+      8,
+      39,
+      46
+    ],
+    "ink_before": 222,
+    "ink_after": 325
+  },
+  {
+    "name": "kick_1",
+    "before": [
+      11,
+      12,
+      36,
+      46
+    ],
+    "after": [
+      8,
+      8,
+      39,
+      46
+    ],
+    "ink_before": 195,
+    "ink_after": 283
+  },
+  {
+    "name": "kick_2",
+    "before": [
+      9,
+      12,
+      39,
+      46
+    ],
+    "after": [
+      7,
+      8,
+      41,
+      46
+    ],
+    "ink_before": 206,
+    "ink_after": 288
+  },
+  {
+    "name": "kick_recover",
+    "before": [
+      13,
+      12,
+      34,
+      46
+    ],
+    "after": [
+      10,
+      8,
+      37,
+      46
+    ],
+    "ink_before": 207,
+    "ink_after": 299
+  },
+  {
+    "name": "guard_4",
+    "before": [
+      13,
+      12,
+      35,
+      46
+    ],
+    "after": [
+      10,
+      8,
+      38,
+      46
+    ],
+    "ink_before": 232,
+    "ink_after": 339
+  },
+  {
+    "name": "crouch",
+    "before": [
+      12,
+      15,
+      36,
+      46
+    ],
+    "after": [
+      9,
+      11,
+      39,
+      46
+    ],
+    "ink_before": 209,
+    "ink_after": 308
+  },
+  {
+    "name": "jump",
+    "before": [
+      11,
+      0,
+      36,
+      35
+    ],
+    "after": [
+      8,
+      0,
+      39,
+      35
+    ],
+    "ink_before": 210,
+    "ink_after": 269
+  },
+  {
+    "name": "jump_kick",
+    "before": [
+      2,
+      3,
+      46,
+      31
+    ],
+    "after": [
+      2,
+      0,
+      46,
+      31
+    ],
+    "ink_before": 273,
+    "ink_after": 353
+  },
+  {
+    "name": "grab_ready",
+    "before": [
+      9,
+      10,
+      39,
+      46
+    ],
+    "after": [
+      7,
+      5,
+      41,
+      46
+    ],
+    "ink_before": 279,
+    "ink_after": 383
+  },
+  {
+    "name": "grab",
+    "before": [
+      10,
+      10,
+      38,
+      46
+    ],
+    "after": [
+      7,
+      5,
+      41,
+      46
+    ],
+    "ink_before": 247,
+    "ink_after": 352
+  },
+  {
+    "name": "hit_1",
+    "before": [
+      9,
+      10,
+      39,
+      46
+    ],
+    "after": [
+      7,
+      5,
+      41,
+      46
+    ],
+    "ink_before": 295,
+    "ink_after": 411
+  },
+  {
+    "name": "hit_2",
+    "before": [
+      8,
+      14,
+      39,
+      46
+    ],
+    "after": [
+      6,
+      10,
+      41,
+      46
+    ],
+    "ink_before": 303,
+    "ink_after": 424
+  },
+  {
+    "name": "fall",
+    "before": [
+      4,
+      22,
+      44,
+      46
+    ],
+    "after": [
+      3,
+      20,
+      45,
+      46
+    ],
+    "ink_before": 268,
+    "ink_after": 331
+  },
+  {
+    "name": "down",
+    "before": [
+      4,
+      31,
+      44,
+      46
+    ],
+    "after": [
+      3,
+      30,
+      45,
+      46
+    ],
+    "ink_before": 227,
+    "ink_after": 264
+  },
+  {
+    "name": "victory",
+    "before": [
+      7,
+      3,
+      41,
+      46
+    ],
+    "after": [
+      5,
+      0,
+      43,
+      46
+    ],
+    "ink_before": 430,
+    "ink_after": 536
+  }
+]

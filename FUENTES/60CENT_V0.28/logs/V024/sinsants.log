@@ -1,0 +1,12 @@
+PASS station rooms, three enemy types together, unique walk frames, final boss HUD
+PASS box strike, facing, collection, +16 cap32, message, expiration, no ghosts, no double pickup, jump/special restrictions
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 1144
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse

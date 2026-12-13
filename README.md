@@ -1,5 +1,8 @@
 # 60 CENT: CONTRA TODO DIOS — V1.0
 
+![Carátula oficial del Tricéfalo](ARTE/60CENT_V1.0_CARATULA_OFICIAL.png)
+
+
 **Tony C. Ware · ZX Spectrum 128K · 2026**
 
 *El rapero con diez céntimos más, más actitud y más mala hostia.*
@@ -39,3 +42,11 @@ Obra de ficción satírica. Las referencias culturales no implican respaldo de t
 La edición V1.0 conserva los binarios aprobados de V0.28 y su fastloader. Las pruebas técnicas archivadas son de un modelo funcional Z80/FDC; no equivalen a certificación de hardware.
 
 **HABEMUS PUTO JUEGO.**
+
+## Documentación y fuentes
+
+- [Atlas Supremo](DOCUMENTACION/60CENT_V1.0_ATLAS_SUPREMO.pdf)
+- [Instrucciones](DOCUMENTACION/60CENT_V1.0_INSTRUCCIONES.pdf)
+- [Historia oficial](DOCUMENTACION/HISTORIA_OFICIAL.txt)
+- [Fuentes completas](FUENTES/60CENT_V0.28/)
+- [Edición y compilación](LEEME_V1.0.md)

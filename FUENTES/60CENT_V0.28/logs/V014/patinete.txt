@@ -1,0 +1,1 @@
+PASS scooter: safe edge entry, moving contact hit, jump dodge, hidden turnaround untargetable, reversed lane chase, Sinclair death, exactly 2 unique poses per orientation

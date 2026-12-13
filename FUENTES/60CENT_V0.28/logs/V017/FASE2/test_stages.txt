@@ -1,0 +1,4 @@
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)

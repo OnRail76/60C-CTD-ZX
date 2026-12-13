@@ -1,0 +1,1 @@
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn

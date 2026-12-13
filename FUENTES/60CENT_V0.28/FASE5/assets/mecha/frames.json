@@ -1,0 +1,181 @@
+{
+  "width": 64,
+  "height": 64,
+  "bytes_per_frame": 512,
+  "anchor": [
+    32,
+    61
+  ],
+  "packing": "row major MSB first, 8 bytes/row",
+  "render": "(background AND mask) OR ink",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 512,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 1024,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 1536,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 2048,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 2560,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 3072,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 3584,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        3,
+        1
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 4096,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        4,
+        0
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 4608,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        4,
+        1
+      ]
+    },
+    {
+      "name": "fire_D",
+      "offset": 5120,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        5,
+        0
+      ]
+    },
+    {
+      "name": "fire_I",
+      "offset": 5632,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        5,
+        1
+      ]
+    }
+  ],
+  "walk_sequence": [
+    "walk_1",
+    "walk_2",
+    "walk_3",
+    "walk_4"
+  ],
+  "walk_phase": [
+    "contact A",
+    "passing A",
+    "contact B",
+    "passing B"
+  ]
+}

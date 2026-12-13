@@ -1,0 +1,7 @@
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+PASS four actual steps, static recovery, four-step retreat and return, blocked idle, 160 crowded updates: 118 moving poses, 91 static recovery frames, 24 retreat moves, attackers ['e0', 'e3']
+PASS box strike, facing, collection, +16 cap32, message, expiration, no ghosts, no double pickup, jump/special restrictions
+PASS boss ranged telegraph, projectile travel, hit 5HP, book strike 6HP, no displayed screen writes

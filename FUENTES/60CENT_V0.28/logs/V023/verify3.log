@@ -1,0 +1,2 @@
+PASS 3 hits, guard vs repeated hits, counterattack damage, dodge, vulnerability restored, ANTISYSTEM bypass, exact health bar
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact

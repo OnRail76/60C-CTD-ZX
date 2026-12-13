@@ -1,0 +1,13 @@
+60 CENT CONTRA TODO DIOS — Pantalla de carga ZX Spectrum
+
+60_CENT_LOADING.scr: 6912 bytes (6144 bitmap + 768 atributos).
+60_CENT_LOADING.png: reconstrucción del SCR, 256 x 192.
+60_CENT_PREVIEW_4X.png: ampliación 4x sin interpolación.
+original.png: ilustración de partida.
+convert.py: fuente de conversión (Python 3, Pillow, NumPy).
+
+Para pantalla normal, copiar los 6912 bytes a 16384 ($4000).
+En BASIC, si se empaqueta como bloque CODE: LOAD "" SCREEN$
+El SCR es un binario crudo, no un TAP ni un bloque con cabecera.
+En 128K, usar pantalla normal (banco 5 visible) o gestionar la pantalla alternativa según el motor.
+Conversión verificada mediante decodificación del binario; no se ha probado dentro del juego.

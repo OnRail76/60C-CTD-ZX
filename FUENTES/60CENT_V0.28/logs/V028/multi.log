@@ -1,0 +1,6 @@
+PASS phase 2 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 3 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 4 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 5 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS all 49 TAP blocks, four transitions and byte-exact official ending (forced victory, simulated ROM tape reads)
+PASS final 250 IRQs, prompt, rewind TAP headers, first title and clean restart

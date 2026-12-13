@@ -1,0 +1,47 @@
+1_benchmark.log:
+Tramo 1: T nominales activos media=203568 pico=224937; instrucciones harness media=22917
+Tramo 2: T nominales activos media=211260 pico=234033; instrucciones harness media=23692
+Tramo 3: T nominales activos media=218935 pico=240865; instrucciones harness media=24462
+Tramo 4: T nominales activos media=101239 pico=111701; instrucciones harness media=11212
+
+1_test_arcade08.log:
+PASS separation 90 frames, positions [(47, 153), (26, 158), (37, 158)] attacking slots ['e1', 'e2']
+PASS 3 distinct visible pulses and final AY decay, no collision after death
+
+1_test_loading.log:
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+
+1_test_multicarga.log:
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map
+
+1_test_music11.log:
+PASS game 768 rows, wrap or silent tail, exact AY register values
+PASS title 32 rows, wrap or silent tail, exact AY register values
+PASS over 32 rows, wrap or silent tail, exact AY register values
+PASS win 32 rows, wrap or silent tail, exact AY register values
+
+1_test_scooter11.log:
+PASS scooter: safe edge entry, moving contact hit, jump dodge, hidden turnaround untargetable, reversed lane chase, Sinclair death, exactly 2 unique poses per orientation
+
+1_test_shadow.log:
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+
+1_test_sinclair.log:
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+
+1_test_stages.log:
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+
+1_test_z80.log:
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 440
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse

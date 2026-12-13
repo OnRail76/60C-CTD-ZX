@@ -1,0 +1,25 @@
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 440
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+PASS separation 90 frames, positions [(47, 153), (26, 158), (37, 158)] attacking slots ['e1', 'e2']
+PASS 3 distinct visible pulses and final AY decay, no collision after death
+PASS scooter: safe edge entry, moving contact hit, jump dodge, hidden turnaround untargetable, reversed lane chase, Sinclair death, exactly 2 unique poses per orientation
+PASS game 768 rows, wrap or silent tail, exact AY register values
+PASS title 32 rows, wrap or silent tail, exact AY register values
+PASS over 32 rows, wrap or silent tail, exact AY register values
+PASS win 32 rows, wrap or silent tail, exact AY register values
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map
+PASS 16 walk frames: original torso preserved pixel by pixel; masks and mirrors exact. Other sprite PNGs unchanged. Phase 2 standalone TAP byte-identical to V0.11.

@@ -1,0 +1,853 @@
+{
+  "width": 48,
+  "height": 48,
+  "bytes_per_frame": 288,
+  "packing": "linear rows, MSB first, 6 bytes/row",
+  "render": "dest = (dest AND mask) OR sprite",
+  "frames": [
+    {
+      "name": "idle_1_D",
+      "action": "idle_1",
+      "direction": "D",
+      "offset": 0,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "idle_1_I",
+      "action": "idle_1",
+      "direction": "I",
+      "offset": 288,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "idle_2_D",
+      "action": "idle_2",
+      "direction": "D",
+      "offset": 576,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "idle_2_I",
+      "action": "idle_2",
+      "direction": "I",
+      "offset": 864,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "action": "walk_1",
+      "direction": "D",
+      "offset": 1152,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        4,
+        0
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "action": "walk_1",
+      "direction": "I",
+      "offset": 1440,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        5,
+        0
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "action": "walk_2",
+      "direction": "D",
+      "offset": 1728,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        0
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "action": "walk_2",
+      "direction": "I",
+      "offset": 2016,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        0
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "action": "walk_3",
+      "direction": "D",
+      "offset": 2304,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "action": "walk_3",
+      "direction": "I",
+      "offset": 2592,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "action": "walk_4",
+      "direction": "D",
+      "offset": 2880,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "action": "walk_4",
+      "direction": "I",
+      "offset": 3168,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        1
+      ]
+    },
+    {
+      "name": "guard_1_D",
+      "action": "guard_1",
+      "direction": "D",
+      "offset": 3456,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        4,
+        1
+      ]
+    },
+    {
+      "name": "guard_1_I",
+      "action": "guard_1",
+      "direction": "I",
+      "offset": 3744,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        5,
+        1
+      ]
+    },
+    {
+      "name": "guard_2_D",
+      "action": "guard_2",
+      "direction": "D",
+      "offset": 4032,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        1
+      ]
+    },
+    {
+      "name": "guard_2_I",
+      "action": "guard_2",
+      "direction": "I",
+      "offset": 4320,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        1
+      ]
+    },
+    {
+      "name": "punch_1_D",
+      "action": "punch_1",
+      "direction": "D",
+      "offset": 4608,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "punch_1_I",
+      "action": "punch_1",
+      "direction": "I",
+      "offset": 4896,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "punch_2_D",
+      "action": "punch_2",
+      "direction": "D",
+      "offset": 5184,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "punch_2_I",
+      "action": "punch_2",
+      "direction": "I",
+      "offset": 5472,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        2
+      ]
+    },
+    {
+      "name": "guard_3_D",
+      "action": "guard_3",
+      "direction": "D",
+      "offset": 5760,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        4,
+        2
+      ]
+    },
+    {
+      "name": "guard_3_I",
+      "action": "guard_3",
+      "direction": "I",
+      "offset": 6048,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        5,
+        2
+      ]
+    },
+    {
+      "name": "kick_ready_D",
+      "action": "kick_ready",
+      "direction": "D",
+      "offset": 6336,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        2
+      ]
+    },
+    {
+      "name": "kick_ready_I",
+      "action": "kick_ready",
+      "direction": "I",
+      "offset": 6624,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        2
+      ]
+    },
+    {
+      "name": "kick_1_D",
+      "action": "kick_1",
+      "direction": "D",
+      "offset": 6912,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "kick_1_I",
+      "action": "kick_1",
+      "direction": "I",
+      "offset": 7200,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        3
+      ]
+    },
+    {
+      "name": "kick_2_D",
+      "action": "kick_2",
+      "direction": "D",
+      "offset": 7488,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "kick_2_I",
+      "action": "kick_2",
+      "direction": "I",
+      "offset": 7776,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        3
+      ]
+    },
+    {
+      "name": "kick_recover_D",
+      "action": "kick_recover",
+      "direction": "D",
+      "offset": 8064,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        4,
+        3
+      ]
+    },
+    {
+      "name": "kick_recover_I",
+      "action": "kick_recover",
+      "direction": "I",
+      "offset": 8352,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        5,
+        3
+      ]
+    },
+    {
+      "name": "guard_4_D",
+      "action": "guard_4",
+      "direction": "D",
+      "offset": 8640,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        3
+      ]
+    },
+    {
+      "name": "guard_4_I",
+      "action": "guard_4",
+      "direction": "I",
+      "offset": 8928,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        3
+      ]
+    },
+    {
+      "name": "crouch_D",
+      "action": "crouch",
+      "direction": "D",
+      "offset": 9216,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "crouch_I",
+      "action": "crouch",
+      "direction": "I",
+      "offset": 9504,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "jump_D",
+      "action": "jump",
+      "direction": "D",
+      "offset": 9792,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 33,
+      "sheet_cell": [
+        2,
+        4
+      ]
+    },
+    {
+      "name": "jump_I",
+      "action": "jump",
+      "direction": "I",
+      "offset": 10080,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 33,
+      "sheet_cell": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "jump_kick_D",
+      "action": "jump_kick",
+      "direction": "D",
+      "offset": 10368,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 30,
+      "sheet_cell": [
+        4,
+        4
+      ]
+    },
+    {
+      "name": "jump_kick_I",
+      "action": "jump_kick",
+      "direction": "I",
+      "offset": 10656,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 30,
+      "sheet_cell": [
+        5,
+        4
+      ]
+    },
+    {
+      "name": "grab_ready_D",
+      "action": "grab_ready",
+      "direction": "D",
+      "offset": 10944,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        4
+      ]
+    },
+    {
+      "name": "grab_ready_I",
+      "action": "grab_ready",
+      "direction": "I",
+      "offset": 11232,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        4
+      ]
+    },
+    {
+      "name": "grab_D",
+      "action": "grab",
+      "direction": "D",
+      "offset": 11520,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        5
+      ]
+    },
+    {
+      "name": "grab_I",
+      "action": "grab",
+      "direction": "I",
+      "offset": 11808,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        5
+      ]
+    },
+    {
+      "name": "hit_1_D",
+      "action": "hit_1",
+      "direction": "D",
+      "offset": 12096,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        5
+      ]
+    },
+    {
+      "name": "hit_1_I",
+      "action": "hit_1",
+      "direction": "I",
+      "offset": 12384,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "hit_2_D",
+      "action": "hit_2",
+      "direction": "D",
+      "offset": 12672,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "hit_2_I",
+      "action": "hit_2",
+      "direction": "I",
+      "offset": 12960,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        5,
+        5
+      ]
+    },
+    {
+      "name": "fall_D",
+      "action": "fall",
+      "direction": "D",
+      "offset": 13248,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        6,
+        5
+      ]
+    },
+    {
+      "name": "fall_I",
+      "action": "fall",
+      "direction": "I",
+      "offset": 13536,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        7,
+        5
+      ]
+    },
+    {
+      "name": "down_D",
+      "action": "down",
+      "direction": "D",
+      "offset": 13824,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        0,
+        6
+      ]
+    },
+    {
+      "name": "down_I",
+      "action": "down",
+      "direction": "I",
+      "offset": 14112,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        1,
+        6
+      ]
+    },
+    {
+      "name": "victory_D",
+      "action": "victory",
+      "direction": "D",
+      "offset": 14400,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        2,
+        6
+      ]
+    },
+    {
+      "name": "victory_I",
+      "action": "victory",
+      "direction": "I",
+      "offset": 14688,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ],
+      "visual_feet_y": 45,
+      "sheet_cell": [
+        3,
+        6
+      ]
+    }
+  ],
+  "walk_sequence": [
+    "walk_1",
+    "walk_2",
+    "walk_3",
+    "walk_4"
+  ],
+  "walk_phase": [
+    "contact A",
+    "passing A",
+    "contact B",
+    "passing B"
+  ]
+}

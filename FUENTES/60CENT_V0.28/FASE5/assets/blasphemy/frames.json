@@ -1,0 +1,151 @@
+{
+  "width": 64,
+  "height": 56,
+  "display_name": "SEGURATA CHUNGO",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 448,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 896,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 1344,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 1792,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 2240,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 2688,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 3136,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 3584,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 4032,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "attack_1_D",
+      "offset": 4480,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "attack_1_I",
+      "offset": 4928,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "attack_4_D",
+      "offset": 5376,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "attack_4_I",
+      "offset": 5824,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 6272,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 6720,
+      "size": 448,
+      "anchor": [
+        32,
+        53
+      ]
+    }
+  ]
+}

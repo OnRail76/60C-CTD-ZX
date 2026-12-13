@@ -1,0 +1,151 @@
+{
+  "width": 48,
+  "height": 48,
+  "display_name": "PERRO PIJO",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 288,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 576,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 864,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 1152,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 1440,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 1728,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 2016,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 2304,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 2592,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "attack_1_D",
+      "offset": 2880,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "attack_1_I",
+      "offset": 3168,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "attack_4_D",
+      "offset": 3456,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "attack_4_I",
+      "offset": 3744,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 4032,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 4320,
+      "size": 288,
+      "anchor": [
+        24,
+        45
+      ]
+    }
+  ]
+}

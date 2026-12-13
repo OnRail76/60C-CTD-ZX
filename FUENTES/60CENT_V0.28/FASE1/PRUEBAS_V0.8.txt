@@ -1,0 +1,19 @@
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 440
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map
+PASS separation 90 frames, positions [(47, 153), (13, 161), (37, 158), (24, 154)] attacking slots ['e2', 'e3']
+PASS 3 distinct visible pulses and final AY decay, no collision after death

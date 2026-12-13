@@ -1,0 +1,7 @@
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 4444
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "60 CENT",
+    "dimensions": [
+      48,
+      48
+    ],
+    "foot": 45,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE1",
+      "FASE2"
+    ]
+  },
+  {
+    "name": "QUINQUI",
+    "dimensions": [
+      48,
+      48
+    ],
+    "foot": 45,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE1"
+    ]
+  },
+  {
+    "name": "GORRAS",
+    "dimensions": [
+      56,
+      56
+    ],
+    "foot": 53,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE1"
+    ]
+  },
+  {
+    "name": "EL CUÑAO",
+    "dimensions": [
+      64,
+      64
+    ],
+    "foot": 61,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE1"
+    ]
+  },
+  {
+    "name": "SAMANTHA",
+    "dimensions": [
+      48,
+      48
+    ],
+    "foot": 45,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE2"
+    ]
+  },
+  {
+    "name": "SABRINA",
+    "dimensions": [
+      64,
+      56
+    ],
+    "foot": 53,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE2"
+    ]
+  },
+  {
+    "name": "MARTA",
+    "dimensions": [
+      56,
+      56
+    ],
+    "foot": 53,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE2"
+    ]
+  },
+  {
+    "name": "DANUTA",
+    "dimensions": [
+      64,
+      64
+    ],
+    "foot": 61,
+    "right_poses": 5,
+    "walk_unique": 4,
+    "phases": [
+      "FASE2"
+    ]
+  }
+]

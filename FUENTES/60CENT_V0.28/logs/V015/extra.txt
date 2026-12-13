@@ -1,0 +1,5 @@
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+PASS scooter: safe edge entry, moving contact hit, jump dodge, hidden turnaround untargetable, reversed lane chase, Sinclair death, exactly 2 unique poses per orientation
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map

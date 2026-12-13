@@ -1,0 +1,1 @@
+PASS 1535 asset files byte-identical to V0.27

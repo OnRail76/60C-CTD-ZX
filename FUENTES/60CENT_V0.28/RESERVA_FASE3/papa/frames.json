@@ -1,0 +1,302 @@
+{
+  "width": 64,
+  "height": 64,
+  "bytes_per_frame": 512,
+  "packing": "MSB first, row-major",
+  "render": "(background AND mask) OR ink",
+  "frames": [
+    {
+      "name": "walk_1_D",
+      "offset": 0,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 512,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 1024,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 1536,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 2048,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 2560,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 3072,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 3584,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        3,
+        1
+      ]
+    },
+    {
+      "name": "idle_D",
+      "offset": 4096,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        4,
+        0
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 4608,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        4,
+        1
+      ]
+    },
+    {
+      "name": "attack_1_D",
+      "offset": 5120,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        5,
+        0
+      ]
+    },
+    {
+      "name": "attack_1_I",
+      "offset": 5632,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        5,
+        1
+      ]
+    },
+    {
+      "name": "attack_2_D",
+      "offset": 6144,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        6,
+        0
+      ]
+    },
+    {
+      "name": "attack_2_I",
+      "offset": 6656,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        6,
+        1
+      ]
+    },
+    {
+      "name": "attack_3_D",
+      "offset": 7168,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        7,
+        0
+      ]
+    },
+    {
+      "name": "attack_3_I",
+      "offset": 7680,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        7,
+        1
+      ]
+    },
+    {
+      "name": "attack_4_D",
+      "offset": 8192,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        8,
+        0
+      ]
+    },
+    {
+      "name": "attack_4_I",
+      "offset": 8704,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        8,
+        1
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 9216,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        9,
+        0
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 9728,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        9,
+        1
+      ]
+    },
+    {
+      "name": "down_D",
+      "offset": 10240,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        10,
+        0
+      ]
+    },
+    {
+      "name": "down_I",
+      "offset": 10752,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ],
+      "sheet_cell": [
+        10,
+        1
+      ]
+    }
+  ],
+  "walk_sequence": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "provisional_attack_aliases": true
+}

@@ -1,0 +1,38 @@
+=== src/test_arcade08.py
+PASS separation 90 frames, positions [(47, 153), (26, 158), (37, 158)] attacking slots ['e1', 'e2']
+PASS 3 distinct visible pulses and final AY decay, no collision after death
+=== src/test_loading.py
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+=== src/test_multicarga.py
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map
+=== src/test_music11.py
+PASS game 768 rows, wrap or silent tail, exact AY register values
+PASS title 32 rows, wrap or silent tail, exact AY register values
+PASS over 32 rows, wrap or silent tail, exact AY register values
+PASS win 32 rows, wrap or silent tail, exact AY register values
+PASS start 32 rows, wrap or silent tail, exact AY register values
+=== src/test_scooter11.py
+PASS scooter: safe edge entry, moving contact hit, jump dodge, hidden turnaround untargetable, reversed lane chase, Sinclair death, exactly 2 unique poses per orientation
+=== src/test_shadow.py
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+=== src/test_sinclair.py
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+=== src/test_stages.py
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+=== src/test_title16.py
+PASS original SCR unchanged outside footer; 128 IRQs, 2 cycles yellow/off/cyan/off
+PASS distinct AY start jingle, 32 IRQ delay, held fire requires release, game theme starts
+PASS Kempston fire
+=== src/test_z80.py
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 1144
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse

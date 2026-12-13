@@ -1,0 +1,151 @@
+{
+  "width": 64,
+  "height": 64,
+  "display_name": "EL SANTISIMO TRICEFALO",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 512,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 1024,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 1536,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 2048,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 2560,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 3072,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 3584,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 4096,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 4608,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "attack_1_D",
+      "offset": 5120,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "attack_1_I",
+      "offset": 5632,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "attack_4_D",
+      "offset": 6144,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "attack_4_I",
+      "offset": 6656,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 7168,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 7680,
+      "size": 512,
+      "anchor": [
+        32,
+        61
+      ]
+    }
+  ]
+}

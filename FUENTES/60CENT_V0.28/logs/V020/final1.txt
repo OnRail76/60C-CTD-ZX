@@ -1,0 +1,2 @@
+PASS box strike, facing, collection, +16 cap32, message, expiration, no ghosts, no double pickup, jump/special restrictions
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact

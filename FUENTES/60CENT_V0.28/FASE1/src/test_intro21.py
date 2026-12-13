@@ -1,0 +1,2 @@
+from test_z80 import CPU,S,R
+c=CPU();c.boot();c.keys=16;c.until('release');c.keys=0;c.until('intro_wait');assert c.displayed()==(R/'loading/PRESENTACION.scr').read_bytes();c.screen(R/'CAPTURA_PRESENTACION_ZX.png');print('PASS stage 1 SCR exact after title');irq=c.irq;c.until('main');assert c.irq-irq==150;print('PASS 150 IRQ pause and game begins');c.pc=S['title'];c.until('title_wait');c.keys=16;c.until('release');c.keys=0;c.until('intro_wait');assert c.displayed()==(R/'loading/PRESENTACION.scr').read_bytes();print('PASS stage 1 SCR survives restart')

@@ -1,0 +1,151 @@
+{
+  "width": 56,
+  "height": 56,
+  "display_name": "LA DE LA ESCOBA",
+  "frames": [
+    {
+      "name": "idle_D",
+      "offset": 0,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "idle_I",
+      "offset": 392,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_1_D",
+      "offset": 784,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_1_I",
+      "offset": 1176,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_2_D",
+      "offset": 1568,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_2_I",
+      "offset": 1960,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_3_D",
+      "offset": 2352,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_3_I",
+      "offset": 2744,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_4_D",
+      "offset": 3136,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "walk_4_I",
+      "offset": 3528,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "attack_1_D",
+      "offset": 3920,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "attack_1_I",
+      "offset": 4312,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "attack_4_D",
+      "offset": 4704,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "attack_4_I",
+      "offset": 5096,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "hit_D",
+      "offset": 5488,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    },
+    {
+      "name": "hit_I",
+      "offset": 5880,
+      "size": 392,
+      "anchor": [
+        28,
+        53
+      ]
+    }
+  ]
+}

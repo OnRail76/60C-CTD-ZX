@@ -1,0 +1,3 @@
+Música original. BIN: registros AY 0-10, 11 bytes por tick de 50 Hz. WAV: simulación aproximada, no grabación Fuse. Temas 1 y 2 y jingles 6-8 integrados. 3-5 preparados para futuras cargas, no están en el TAP actual. Fuente: ASCII 32-95, 8 bytes por carácter.
+
+V0.16: 09_PRESS_FIRE: jingle de confirmación, 32 ticks (0,64 s) en el juego. BIN completo de la barra, WAV recortado a los ticks utilizados.

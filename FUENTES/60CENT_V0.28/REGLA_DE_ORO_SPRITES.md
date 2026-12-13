@@ -1,0 +1,3 @@
+# Norma general de producción gráfica de Tony C. Ware
+Aplicable a todos los proyectos presentes y futuros.
+**NUNCA se parchean sprites.** Si un personaje requiere rehacerse, se sustituye el conjunto completo de sus poses en el estilo aprobado del juego. No se injertan piernas, torsos ni partes de versiones anteriores. No se altera el estilo visual por resolver un defecto de animación. Se verifica el ciclo de contacto, paso, contacto opuesto y paso opuesto, apoyos y proporciones, en movimiento a resolución nativa; compilar no es aprobación estética. No declarar definitiva una versión hasta que la marcha sea satisfactoria.

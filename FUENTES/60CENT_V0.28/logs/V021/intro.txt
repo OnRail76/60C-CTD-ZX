@@ -1,0 +1,3 @@
+PASS stage 1 SCR exact after title
+PASS 150 IRQ pause and game begins
+PASS stage 1 SCR survives restart

@@ -1,0 +1,6 @@
+PASS phase 2 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 3 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS all 27 TAP blocks and both transitions (forced victory, simulated ROM tape reads)
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block

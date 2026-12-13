@@ -1,0 +1,30 @@
+==== test_z80
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 440
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse
+==== test_stages
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)
+==== test_loading
+PASS completion beep, held key rejected, new key and release required, title separate
+PASS Kempston fire edge
+PASS exact original SCR is first raw data block
+==== test_sinclair
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+==== test_arcade08
+PASS separation 90 frames, positions [(47, 153), (13, 161), (37, 158), (24, 154)] attacking slots ['e2', 'e3']
+PASS 3 distinct visible pulses and final AY decay, no collision after death
+==== test_shadow
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+==== bench_render
+Tramo 1: T nominales activos media=207923 pico=231782; instrucciones harness media=23304
+Tramo 2: T nominales activos media=212442 pico=235018; instrucciones harness media=23734
+Tramo 3: T nominales activos media=218592 pico=240757; instrucciones harness media=24329
+Tramo 4: T nominales activos media=102614 pico=113804; instrucciones harness media=11341
+PASS 52 frames in both orientations, exact binary masks and original ground/air anchor. Other actor, street and loading assets identical to V0.9.

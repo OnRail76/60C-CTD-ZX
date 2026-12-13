@@ -1,0 +1,1 @@
+PASS four actual steps, static recovery, four-step retreat and return, blocked idle, 160 crowded updates: 117 moving poses, 91 static recovery frames, 24 retreat moves, attackers ['e0', 'e3']

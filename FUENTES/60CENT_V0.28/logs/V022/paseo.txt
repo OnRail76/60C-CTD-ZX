@@ -1,0 +1,9 @@
+PASS four ordinary enemy types coexist, distinct walking poses, dog can be hit and defeated
+PASS boss ranged telegraph, projectile travel, hit 5HP, headbutt 6HP, no displayed screen writes
+PASS loader trap and title SCR
+PASS spawn/map 32 6
+PASS motion, draw and depth order; AY port writes 1144
+PASS special real interrupt tick count and one HP
+PASS normal hit and kill
+PASS penetrant laser logic and boss damage/face
+PASS TAP blocks and checksums; not Fuse

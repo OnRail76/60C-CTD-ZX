@@ -1,0 +1,5 @@
+PASS 10 reserves per ordinary room; 41 total normal enemies per phase, 4 more per room
+PASS 244 gameplay frames, no visible VRAM writes
+PASS selective berserker, two hits, bonus damage, guard ends [(4, 8), (13, 8)]
+PASS real crate, pickup, three bursts, facing and depth, ammo exhausted
+PASS boss damage 3 for laser/contact/UZI, no same-frame stack

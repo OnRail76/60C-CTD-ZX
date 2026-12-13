@@ -1,0 +1,5 @@
+PASS game 768 rows, wrap or silent tail, exact AY register values
+PASS title 32 rows, wrap or silent tail, exact AY register values
+PASS over 32 rows, wrap or silent tail, exact AY register values
+PASS win 32 rows, wrap or silent tail, exact AY register values
+PASS start 32 rows, wrap or silent tail, exact AY register values

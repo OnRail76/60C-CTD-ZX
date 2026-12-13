@@ -1,0 +1,4 @@
+PASS phase 2 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 3 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS phase 4 SCR exact, resident replaced, six banks, preserved lives and score, map
+PASS all 35 TAP blocks and three transitions (forced victory, simulated ROM tape reads)

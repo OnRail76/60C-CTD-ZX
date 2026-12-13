@@ -1,0 +1,12 @@
+PASS game 768 rows, wrap or silent tail, exact AY register values
+PASS title 32 rows, wrap or silent tail, exact AY register values
+PASS over 32 rows, wrap or silent tail, exact AY register values
+PASS win 32 rows, wrap or silent tail, exact AY register values
+PASS start 32 rows, wrap or silent tail, exact AY register values
+PASS original SCR unchanged outside footer; 128 IRQs, 2 cycles yellow/off/cyan/off
+PASS distinct AY start jingle, 32 IRQ delay, held fire requires release, game theme starts
+PASS Kempston fire
+PASS stage 2 tile map, enemies, draw order
+PASS stage 3 tile map, enemies, draw order
+PASS stage 4 tile map, enemies, draw order
+PASS victory screen transition (forced stage/defeat)

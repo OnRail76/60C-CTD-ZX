@@ -1,0 +1,6 @@
+PASS actual fire input, 3 explosion poses over 5 visible updates, AY noise registers, no repeated score or collision, no visible VRAM writes, cleanup
+PASS scooter: 60 hitbox cases, 5 active attack updates, one-hit kill, no extra score, short stationary death, jump dodge, hidden return, original two poses
+PASS 244 combat frames across 4 stages: one flip per frame, zero visible VRAM writes, exact pixels vs clean reference; sprite banks intact
+PASS death flash, no HP/attacks after defeat, reserve refill cap, only 60 down pose and respawn
+PASS four actual steps, static recovery, four-step retreat and return, blocked idle, 160 crowded updates: 106 moving poses, 88 static recovery frames, 24 retreat moves, attackers ['e0', 'e1']
+PASS 19 TAP blocks; actual Z80 relocated loader switches resident, loads phase 2 banks, preserves lives and score; loads correct tile map

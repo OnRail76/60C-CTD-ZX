@@ -1,0 +1,2 @@
+PASS separation 90 frames, positions [(37, 151), (26, 166), (37, 167), (24, 150)] attacking slots ['e0', 'e3']
+PASS 3 distinct visible pulses and final AY decay, no collision after death
