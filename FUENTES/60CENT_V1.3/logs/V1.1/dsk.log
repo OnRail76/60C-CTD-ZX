@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/data/contrast11/60CENT_V0.28/DSK_FASTLOADER/test_dsk.py", line 20, in <module>
+    assert index['used_sectors']==1193
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,816 @@
+{
+  "banks": {
+    "0": 16241,
+    "1": 16384,
+    "3": 16328,
+    "4": 16302,
+    "6": 9814,
+    "7": 16384,
+    "2": 2034
+  },
+  "tiles": 49152,
+  "map": 49888,
+  "title": 53504,
+  "frames": {
+    "cent/idle_1/D/0": [
+      4,
+      51236
+    ],
+    "cent/idle_1/D/4": [
+      4,
+      61556
+    ],
+    "cent/idle_1/I/0": [
+      4,
+      51576
+    ],
+    "cent/idle_1/I/4": [
+      4,
+      61862
+    ],
+    "cent/walk_1/D/0": [
+      4,
+      56556
+    ],
+    "cent/walk_1/D/4": [
+      4,
+      60940
+    ],
+    "cent/walk_1/I/0": [
+      4,
+      56872
+    ],
+    "cent/walk_1/I/4": [
+      4,
+      61248
+    ],
+    "cent/walk_2/D/0": [
+      6,
+      50006
+    ],
+    "cent/walk_2/D/4": [
+      6,
+      53346
+    ],
+    "cent/walk_2/I/0": [
+      6,
+      50286
+    ],
+    "cent/walk_2/I/4": [
+      6,
+      53618
+    ],
+    "cent/walk_3/D/0": [
+      6,
+      51686
+    ],
+    "cent/walk_3/D/4": [
+      6,
+      54434
+    ],
+    "cent/walk_3/I/0": [
+      6,
+      51964
+    ],
+    "cent/walk_3/I/4": [
+      6,
+      54700
+    ],
+    "cent/walk_4/D/0": [
+      1,
+      65296
+    ],
+    "cent/walk_4/D/4": [
+      6,
+      56022
+    ],
+    "cent/walk_4/I/0": [
+      6,
+      58070
+    ],
+    "cent/walk_4/I/4": [
+      6,
+      56282
+    ],
+    "cent/guard_1/D/0": [
+      4,
+      64596
+    ],
+    "cent/guard_1/D/4": [
+      6,
+      50566
+    ],
+    "cent/guard_1/I/0": [
+      4,
+      64882
+    ],
+    "cent/guard_1/I/4": [
+      6,
+      50846
+    ],
+    "cent/punch_1/D/0": [
+      4,
+      65168
+    ],
+    "cent/punch_1/D/4": [
+      6,
+      51126
+    ],
+    "cent/punch_1/I/0": [
+      6,
+      49152
+    ],
+    "cent/punch_1/I/4": [
+      6,
+      51406
+    ],
+    "cent/punch_2/D/0": [
+      4,
+      63392
+    ],
+    "cent/punch_2/D/4": [
+      6,
+      49438
+    ],
+    "cent/punch_2/I/0": [
+      4,
+      63696
+    ],
+    "cent/punch_2/I/4": [
+      6,
+      49722
+    ],
+    "cent/kick_1/D/0": [
+      6,
+      56542
+    ],
+    "cent/kick_1/D/4": [
+      6,
+      55498
+    ],
+    "cent/kick_1/I/0": [
+      6,
+      56798
+    ],
+    "cent/kick_1/I/4": [
+      6,
+      55760
+    ],
+    "cent/jump/D/0": [
+      6,
+      54966
+    ],
+    "cent/jump/D/4": [
+      6,
+      57566
+    ],
+    "cent/jump/I/0": [
+      6,
+      55232
+    ],
+    "cent/jump/I/4": [
+      6,
+      57818
+    ],
+    "cent/hit_1/D/0": [
+      4,
+      55916
+    ],
+    "cent/hit_1/D/4": [
+      4,
+      62168
+    ],
+    "cent/hit_1/I/0": [
+      4,
+      56236
+    ],
+    "cent/hit_1/I/4": [
+      4,
+      62474
+    ],
+    "cent/down/D/0": [
+      6,
+      58650
+    ],
+    "cent/down/D/4": [
+      6,
+      58310
+    ],
+    "cent/down/I/0": [
+      6,
+      58808
+    ],
+    "cent/down/I/4": [
+      6,
+      58480
+    ],
+    "sin/idle/D/0": [
+      4,
+      58448
+    ],
+    "sin/idle/D/4": [
+      4,
+      60320
+    ],
+    "sin/idle/I/0": [
+      4,
+      58760
+    ],
+    "sin/idle/I/4": [
+      4,
+      60630
+    ],
+    "sin/walk_1/D/0": [
+      4,
+      57820
+    ],
+    "sin/walk_1/D/4": [
+      4,
+      59072
+    ],
+    "sin/walk_1/I/0": [
+      4,
+      58134
+    ],
+    "sin/walk_1/I/4": [
+      4,
+      59384
+    ],
+    "sin/walk_2/D/0": [
+      6,
+      52242
+    ],
+    "sin/walk_2/D/4": [
+      6,
+      53890
+    ],
+    "sin/walk_2/I/0": [
+      6,
+      52518
+    ],
+    "sin/walk_2/I/4": [
+      6,
+      54162
+    ],
+    "sin/walk_3/D/0": [
+      4,
+      59696
+    ],
+    "sin/walk_3/D/4": [
+      4,
+      57188
+    ],
+    "sin/walk_3/I/0": [
+      4,
+      60008
+    ],
+    "sin/walk_3/I/4": [
+      4,
+      57504
+    ],
+    "sin/walk_4/D/0": [
+      6,
+      52794
+    ],
+    "sin/walk_4/D/4": [
+      6,
+      57054
+    ],
+    "sin/walk_4/I/0": [
+      6,
+      53070
+    ],
+    "sin/walk_4/I/4": [
+      6,
+      57310
+    ],
+    "sin/rosary_windup/D/0": [
+      4,
+      51916
+    ],
+    "sin/rosary_windup/D/4": [
+      4,
+      54620
+    ],
+    "sin/rosary_windup/I/0": [
+      4,
+      52256
+    ],
+    "sin/rosary_windup/I/4": [
+      4,
+      54944
+    ],
+    "sin/rosary_swing/D/0": [
+      3,
+      64776
+    ],
+    "sin/rosary_swing/D/4": [
+      3,
+      64056
+    ],
+    "sin/rosary_swing/I/0": [
+      3,
+      65128
+    ],
+    "sin/rosary_swing/I/4": [
+      3,
+      64416
+    ],
+    "sin/hit/D/0": [
+      4,
+      62780
+    ],
+    "sin/hit/D/4": [
+      4,
+      64000
+    ],
+    "sin/hit/I/0": [
+      4,
+      63086
+    ],
+    "sin/hit/I/4": [
+      4,
+      64298
+    ],
+    "blasphemy/idle/D/0": [
+      3,
+      51260
+    ],
+    "blasphemy/idle/D/4": [
+      3,
+      56220
+    ],
+    "blasphemy/idle/I/0": [
+      3,
+      51678
+    ],
+    "blasphemy/idle/I/4": [
+      3,
+      56622
+    ],
+    "blasphemy/walk_1/D/0": [
+      3,
+      53760
+    ],
+    "blasphemy/walk_1/D/4": [
+      3,
+      57024
+    ],
+    "blasphemy/walk_1/I/0": [
+      3,
+      54172
+    ],
+    "blasphemy/walk_1/I/4": [
+      3,
+      57424
+    ],
+    "blasphemy/walk_2/D/0": [
+      4,
+      49856
+    ],
+    "blasphemy/walk_2/D/4": [
+      4,
+      50548
+    ],
+    "blasphemy/walk_2/I/0": [
+      4,
+      50202
+    ],
+    "blasphemy/walk_2/I/4": [
+      4,
+      50892
+    ],
+    "blasphemy/walk_3/D/0": [
+      3,
+      57824
+    ],
+    "blasphemy/walk_3/D/4": [
+      3,
+      61012
+    ],
+    "blasphemy/walk_3/I/0": [
+      3,
+      58224
+    ],
+    "blasphemy/walk_3/I/4": [
+      3,
+      61406
+    ],
+    "blasphemy/walk_4/D/0": [
+      4,
+      53948
+    ],
+    "blasphemy/walk_4/D/4": [
+      4,
+      52596
+    ],
+    "blasphemy/walk_4/I/0": [
+      4,
+      54284
+    ],
+    "blasphemy/walk_4/I/4": [
+      4,
+      52934
+    ],
+    "blasphemy/attack_1/D/0": [
+      1,
+      58284
+    ],
+    "blasphemy/attack_1/D/4": [
+      3,
+      50420
+    ],
+    "blasphemy/attack_1/I/0": [
+      1,
+      58738
+    ],
+    "blasphemy/attack_1/I/4": [
+      3,
+      50840
+    ],
+    "blasphemy/attack_4/D/0": [
+      1,
+      62292
+    ],
+    "blasphemy/attack_4/D/4": [
+      1,
+      60092
+    ],
+    "blasphemy/attack_4/I/0": [
+      1,
+      62724
+    ],
+    "blasphemy/attack_4/I/4": [
+      1,
+      60538
+    ],
+    "blasphemy/hit/D/0": [
+      3,
+      59424
+    ],
+    "blasphemy/hit/D/4": [
+      3,
+      52932
+    ],
+    "blasphemy/hit/I/0": [
+      3,
+      59822
+    ],
+    "blasphemy/hit/I/4": [
+      3,
+      53346
+    ],
+    "pater/idle/D/0": [
+      3,
+      58624
+    ],
+    "pater/idle/D/4": [
+      3,
+      49576
+    ],
+    "pater/idle/I/0": [
+      3,
+      59024
+    ],
+    "pater/idle/I/4": [
+      3,
+      49998
+    ],
+    "pater/walk_1/D/0": [
+      3,
+      60220
+    ],
+    "pater/walk_1/D/4": [
+      1,
+      64020
+    ],
+    "pater/walk_1/I/0": [
+      3,
+      60616
+    ],
+    "pater/walk_1/I/4": [
+      1,
+      64446
+    ],
+    "pater/walk_2/D/0": [
+      3,
+      63308
+    ],
+    "pater/walk_2/D/4": [
+      4,
+      55268
+    ],
+    "pater/walk_2/I/0": [
+      3,
+      63682
+    ],
+    "pater/walk_2/I/4": [
+      4,
+      55592
+    ],
+    "pater/walk_3/D/0": [
+      3,
+      55404
+    ],
+    "pater/walk_3/D/4": [
+      3,
+      52096
+    ],
+    "pater/walk_3/I/0": [
+      3,
+      55812
+    ],
+    "pater/walk_3/I/4": [
+      3,
+      52514
+    ],
+    "pater/walk_4/D/0": [
+      4,
+      49152
+    ],
+    "pater/walk_4/D/4": [
+      4,
+      53272
+    ],
+    "pater/walk_4/I/0": [
+      4,
+      49504
+    ],
+    "pater/walk_4/I/4": [
+      4,
+      53610
+    ],
+    "pater/attack_1/D/0": [
+      7,
+      65100
+    ],
+    "pater/attack_1/D/4": [
+      1,
+      60984
+    ],
+    "pater/attack_1/I/0": [
+      1,
+      61420
+    ],
+    "pater/attack_1/I/4": [
+      1,
+      61856
+    ],
+    "pater/attack_4/D/0": [
+      1,
+      51224
+    ],
+    "pater/attack_4/D/4": [
+      1,
+      55324
+    ],
+    "pater/attack_4/I/0": [
+      1,
+      51738
+    ],
+    "pater/attack_4/I/4": [
+      1,
+      55832
+    ],
+    "pater/hit/D/0": [
+      3,
+      61800
+    ],
+    "pater/hit/D/4": [
+      3,
+      62556
+    ],
+    "pater/hit/I/0": [
+      3,
+      62178
+    ],
+    "pater/hit/I/4": [
+      3,
+      62932
+    ],
+    "papa/idle/D/0": [
+      7,
+      64028
+    ],
+    "papa/idle/D/4": [
+      1,
+      49152
+    ],
+    "papa/idle/I/0": [
+      7,
+      64564
+    ],
+    "papa/idle/I/4": [
+      1,
+      49672
+    ],
+    "papa/walk_1/D/0": [
+      1,
+      53280
+    ],
+    "papa/walk_1/D/4": [
+      1,
+      50192
+    ],
+    "papa/walk_1/I/0": [
+      1,
+      53792
+    ],
+    "papa/walk_1/I/4": [
+      1,
+      50708
+    ],
+    "papa/walk_2/D/0": [
+      1,
+      59192
+    ],
+    "papa/walk_2/D/4": [
+      1,
+      64872
+    ],
+    "papa/walk_2/I/0": [
+      1,
+      59642
+    ],
+    "papa/walk_2/I/4": [
+      3,
+      49152
+    ],
+    "papa/walk_3/D/0": [
+      1,
+      52252
+    ],
+    "papa/walk_3/D/4": [
+      1,
+      54304
+    ],
+    "papa/walk_3/I/0": [
+      1,
+      52766
+    ],
+    "papa/walk_3/I/4": [
+      1,
+      54814
+    ],
+    "papa/walk_4/D/0": [
+      1,
+      63156
+    ],
+    "papa/walk_4/D/4": [
+      3,
+      54584
+    ],
+    "papa/walk_4/I/0": [
+      1,
+      63588
+    ],
+    "papa/walk_4/I/4": [
+      3,
+      54994
+    ],
+    "papa/attack_1/D/0": [
+      7,
+      60680
+    ],
+    "papa/attack_1/D/4": [
+      7,
+      57240
+    ],
+    "papa/attack_1/I/0": [
+      7,
+      61240
+    ],
+    "papa/attack_1/I/4": [
+      7,
+      57818
+    ],
+    "papa/attack_4/D/0": [
+      7,
+      56064
+    ],
+    "papa/attack_4/D/4": [
+      0,
+      63033
+    ],
+    "papa/attack_4/I/0": [
+      7,
+      56652
+    ],
+    "papa/attack_4/I/4": [
+      0,
+      63623
+    ],
+    "papa/hit/D/0": [
+      1,
+      56340
+    ],
+    "papa/hit/D/4": [
+      1,
+      57348
+    ],
+    "papa/hit/I/0": [
+      1,
+      56844
+    ],
+    "papa/hit/I/4": [
+      1,
+      57816
+    ],
+    "mecha/idle/D/0": [
+      0,
+      61813
+    ],
+    "mecha/idle/D/4": [
+      0,
+      64213
+    ],
+    "mecha/idle/I/0": [
+      0,
+      62423
+    ],
+    "mecha/idle/I/4": [
+      0,
+      64803
+    ],
+    "mecha/walk_1/D/0": [
+      0,
+      61813
+    ],
+    "mecha/walk_1/D/4": [
+      0,
+      64213
+    ],
+    "mecha/walk_1/I/0": [
+      0,
+      62423
+    ],
+    "mecha/walk_1/I/4": [
+      0,
+      64803
+    ],
+    "mecha/walk_2/D/0": [
+      0,
+      59309
+    ],
+    "mecha/walk_2/D/4": [
+      0,
+      60569
+    ],
+    "mecha/walk_2/I/0": [
+      0,
+      59939
+    ],
+    "mecha/walk_2/I/4": [
+      0,
+      61191
+    ],
+    "mecha/walk_3/D/0": [
+      7,
+      58396
+    ],
+    "mecha/walk_3/D/4": [
+      7,
+      62916
+    ],
+    "mecha/walk_3/I/0": [
+      7,
+      58972
+    ],
+    "mecha/walk_3/I/4": [
+      7,
+      63472
+    ],
+    "mecha/walk_4/D/0": [
+      7,
+      59548
+    ],
+    "mecha/walk_4/D/4": [
+      7,
+      61800
+    ],
+    "mecha/walk_4/I/0": [
+      7,
+      60114
+    ],
+    "mecha/walk_4/I/4": [
+      7,
+      62358
+    ],
+    "mecha/fire/D/0": [
+      0,
+      61813
+    ],
+    "mecha/fire/D/4": [
+      0,
+      64213
+    ],
+    "mecha/fire/I/0": [
+      0,
+      62423
+    ],
+    "mecha/fire/I/4": [
+      0,
+      64803
+    ]
+  }
+}

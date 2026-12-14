@@ -1,0 +1,13 @@
+PASS DSK geometry, boot checksum, 46 block SHA256 checks
+PASS boot FE10 -> service -> actual disk sectors -> title, injected CRC error retried
+PASS transition 2 SCR and six banks exact, lives/score retained
+PASS transition 3 SCR and six banks exact, lives/score retained
+PASS transition 4 SCR and six banks exact, lives/score retained
+PASS transition 5 SCR and six banks exact, lives/score retained
+PASS ending exact, 250 IRQs, fire -> direct disk restart -> original title and clean new game
+PASS 320 gameplay frames with disk service backup unchanged; no tape calls, minimum SP 0xbda2 disk reads 200 motor transitions [False, True, False, True, False, True, False, True, False, True, False, True, False, True, False]
+PASS DSK game over phase 1 -> El Barrio, score 0 lives 3 HP 32
+PASS DSK game over phase 2 -> El Barrio, score 0 lives 3 HP 32
+PASS DSK game over phase 3 -> El Barrio, score 0 lives 3 HP 32
+PASS DSK game over phase 4 -> El Barrio, score 0 lives 3 HP 32
+PASS DSK game over phase 5 -> El Barrio, score 0 lives 3 HP 32

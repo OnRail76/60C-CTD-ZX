@@ -1,0 +1,8 @@
+# 60 CENT V1.3 — AS-60, GAME OVER y balance berserker
+
+- AS-60: secuencia de la lámina nativa V1.2 (contando desde 1) 1, 2, 4, 5 en ambas direcciones. El primero se comparte entre reposo, marcha y disparo. Cuatro imágenes únicas por sentido; el empaquetador deduplica las referencias sin tocar la lógica de selección de poses. No se redibuja ningún personaje. Altura de láser V1.2 conservada (25 px sobre los pies, antes del redondeo por atributos).
+- Game Over: en fase 1 se reutiliza el título y se reinicia la partida. En fases 2–5, TAP muestra REBOBINA LA CINTA / PULSA FUEGO Y PLAY, carga la cabecera BASIC y el resident original desde un stub relocalizado en B900. DSK llama al servicio de reinicio del disco y recarga fase 1 sin rebobinar. Se distingue derrota de victoria incluso si coinciden estados de transición. Se conserva el final oficial.
+- Berserkers: se conserva la secuencia de dos ataques, protección temporal y contraataque. Se elimina el incremento de tres puntos por golpe. No se modifica la tabla normal de daños ni los jefes.
+- Las cinco cargas compilan. Pruebas funcionales: 49 bloques TAP, 46 bloques DSK, cuatro transiciones en cada formato, final, reinicio por derrota en las cinco fases, director, UZI y daño a jefes. DSK usa un modelo funcional FDC con ejecución agrupada del bucle de recepción en las pruebas; no emula tiempos reales ni sustituye Fuse/hardware.
+- Compilación: bash COMPILAR_V028.sh; python3 DSK_FASTLOADER/build_dsk.py. Los nombres internos V0.28 de los binarios se mantienen por compatibilidad con los scripts de compilación y prueba. Los archivos distribuidos se llaman 60CENT_V13.tap y 60CENT_V13.dsk.
+- Configuración DSK: Spectrum +3, unidad A de 80 pistas doble cara en Fuse. En cinta usar el TAP multicarga completo.

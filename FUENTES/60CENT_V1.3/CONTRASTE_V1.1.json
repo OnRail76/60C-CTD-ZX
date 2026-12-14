@@ -1,0 +1,188 @@
+[
+  {
+    "phase": 1,
+    "slot": "blasphemy",
+    "frames": 22,
+    "extra_black": 4540
+  },
+  {
+    "phase": 1,
+    "slot": "cent",
+    "frames": 52,
+    "extra_black": 7232
+  },
+  {
+    "phase": 1,
+    "slot": "mecha",
+    "frames": 12,
+    "extra_black": 2980
+  },
+  {
+    "phase": 1,
+    "slot": "papa",
+    "frames": 16,
+    "extra_black": 4128
+  },
+  {
+    "phase": 1,
+    "slot": "pater",
+    "frames": 16,
+    "extra_black": 3338
+  },
+  {
+    "phase": 1,
+    "slot": "sin",
+    "frames": 16,
+    "extra_black": 2968
+  },
+  {
+    "phase": 2,
+    "slot": "blasphemy",
+    "frames": 16,
+    "extra_black": 3102
+  },
+  {
+    "phase": 2,
+    "slot": "cent",
+    "frames": 52,
+    "extra_black": 7232
+  },
+  {
+    "phase": 2,
+    "slot": "mecha",
+    "frames": 12,
+    "extra_black": 2980
+  },
+  {
+    "phase": 2,
+    "slot": "papa",
+    "frames": 16,
+    "extra_black": 3814
+  },
+  {
+    "phase": 2,
+    "slot": "pater",
+    "frames": 16,
+    "extra_black": 3050
+  },
+  {
+    "phase": 2,
+    "slot": "sin",
+    "frames": 16,
+    "extra_black": 2740
+  },
+  {
+    "phase": 3,
+    "slot": "blasphemy",
+    "frames": 16,
+    "extra_black": 3534
+  },
+  {
+    "phase": 3,
+    "slot": "cent",
+    "frames": 52,
+    "extra_black": 7232
+  },
+  {
+    "phase": 3,
+    "slot": "mecha",
+    "frames": 12,
+    "extra_black": 2980
+  },
+  {
+    "phase": 3,
+    "slot": "papa",
+    "frames": 16,
+    "extra_black": 5206
+  },
+  {
+    "phase": 3,
+    "slot": "pater",
+    "frames": 16,
+    "extra_black": 4106
+  },
+  {
+    "phase": 3,
+    "slot": "sin",
+    "frames": 16,
+    "extra_black": 3370
+  },
+  {
+    "phase": 4,
+    "slot": "blasphemy",
+    "frames": 16,
+    "extra_black": 2422
+  },
+  {
+    "phase": 4,
+    "slot": "cent",
+    "frames": 52,
+    "extra_black": 7232
+  },
+  {
+    "phase": 4,
+    "slot": "dog",
+    "frames": 16,
+    "extra_black": 1596
+  },
+  {
+    "phase": 4,
+    "slot": "mecha",
+    "frames": 12,
+    "extra_black": 2980
+  },
+  {
+    "phase": 4,
+    "slot": "papa",
+    "frames": 18,
+    "extra_black": 3658
+  },
+  {
+    "phase": 4,
+    "slot": "pater",
+    "frames": 16,
+    "extra_black": 2690
+  },
+  {
+    "phase": 4,
+    "slot": "sin",
+    "frames": 16,
+    "extra_black": 2884
+  },
+  {
+    "phase": 5,
+    "slot": "blasphemy",
+    "frames": 16,
+    "extra_black": 3434
+  },
+  {
+    "phase": 5,
+    "slot": "cent",
+    "frames": 52,
+    "extra_black": 7232
+  },
+  {
+    "phase": 5,
+    "slot": "mecha",
+    "frames": 12,
+    "extra_black": 2980
+  },
+  {
+    "phase": 5,
+    "slot": "papa",
+    "frames": 16,
+    "extra_black": 3880
+  },
+  {
+    "phase": 5,
+    "slot": "pater",
+    "frames": 16,
+    "extra_black": 3122
+  },
+  {
+    "phase": 5,
+    "slot": "sin",
+    "frames": 16,
+    "extra_black": 2418
+  }
+]
